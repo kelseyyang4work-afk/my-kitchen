@@ -1,0 +1,15 @@
+# Third-Party Notices
+
+My Kitchen uses the following third-party software:
+
+## Tesseract.js
+
+- Version: 5.1.1
+- Purpose: Optical Character Recognition (OCR)
+- License: Apache License, Version 2.0
+- Source: https://github.com/naptha/tesseract.js
+- License text: https://www.apache.org/licenses/LICENSE-2.0
+
+Tesseract.js and its associated components remain subject to their respective licenses.
+
+Additional third-party notices will be maintained as new dependencies are introduced.
